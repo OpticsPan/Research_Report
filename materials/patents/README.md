@@ -22,6 +22,22 @@
 
 | 公开号与转写稿 | 专利名称 | 转写状态 |
 | --- | --- | --- |
+| [US6952253B2](US6952253B2/fulltext.md) | ASML 扫描/步进投影与气封浸没式光刻装置 | [公报](US6952253B2/original.pdf)，MinerU 覆盖 21/21 页，部分核对，第 1、4–6、11–13 页，Fig.1–2，Step/Scan 与液槽气封 |
+| [US6008500A](US6008500A/fulltext.md) | Nikon 动态隔振反力框曝光掩膜台 | [公报](US6008500A/original.pdf)，MinerU 覆盖 13/13 页，部分核对，第 1–3、9 页，Fig.1 窗框导轨与重心驱动 |
+| [US4391494A](US4391494A/fulltext.md) | Ultratech/Hershel Wynne-Dyson 1:1 折反步进光刻机 | [公报](US4391494A/original.pdf)，MinerU 覆盖 17/17 页，部分核对，第 1–2 页，首页光路图与 Fig.1–2 |
+| [CN110119070A](CN110119070A/fulltext.md) | SMEE 封装用大视场 -2X 投影物镜与曝光系统 | [公报](CN110119070A/original.pdf)，MinerU 覆盖 22/22 页，部分核对，第 1–3 页，权利要求 1–17，图 1（Ø135 mm，NA 0.14） |
+| [CN117130226A](CN117130226A/fulltext.md) | SMEE 全对称 -1X 宽场投影物镜与光刻机 | [公报](CN117130226A/original.pdf)，MinerU 覆盖 16/16 页，部分核对，第 1–3 页，权利要求 1–10，图 1（≤14 片，Ø≤200 mm） |
+| [US3748015A](US3748015A/fulltext.md) | Perkin-Elmer Offner 1:1 全反射同心球面镜扫描系统 | [公报](US3748015A/original.pdf)，MinerU 覆盖 8/8 页，部分核对，第 1–8 页，Fig.1–3/6–7，圆弧狭缝与单滑架 1:1 扫描 |
+| [US4708465A](US4708465A/fulltext.md) | Canon MPA 1:1 镜面投影扫描曝光装置 | [公报](US4708465A/original.pdf)，MinerU 覆盖 11/11 页，部分核对，第 1–6 页，Fig.1 一体滑架与气浮导轨扫描 |
+| [CN116009365A](CN116009365A/fulltext.md) | 智慧星空 365–405 nm 无掩膜 SLM 紫外投影物镜 | [公报](CN116009365A/original.pdf)，MinerU 覆盖 17/17 页，部分核对，第 1–3 页，权利要求 1–9，图 1（12/14 片球面双远心） |
+| [US4136459A](US4136459A/fulltext.md) | Karl Süss 掩膜对准机楔形误差补偿头（WEC）定隙规 | [公报](US4136459A/original.pdf)，MinerU 覆盖 5/5 页，部分核对，第 1–5 页，Fig.1 球铰链与 10–200 μm 箔片规 |
+| [CN117930602A](CN117930602A/fulltext.md) | 上海图双精密多点距离传感器掩膜对准系统 | [公报](CN117930602A/original.pdf)，MinerU 覆盖 19/19 页，部分核对，第 1–3 页，权利要求 1–8，图 1 |
+| [CN119805888A](CN119805888A/fulltext.md) | 合肥芯碁微装 LDI 多相机等距触发对位方法 | [公报](CN119805888A/original.pdf)，MinerU 覆盖 16/16 页，部分核对，第 1–3 页，权利要求 1–8，图 1 |
+| [US6334960B1](US6334960B1/fulltext.md) | 步进-闪光纳米压印光刻（SFIL） | [公报](US6334960B1/original.pdf)，MinerU 覆盖 8/8 页，部分核对，第 1–2 页，Fig.1A/1B |
+| [CN122982022A](CN122982022A/webtext.md) | 智风起基于虚拟光栅的类莫尔条纹对准方法 | 待原件，保留[公开网页](https://patents.google.com/patent/CN122982022A/zh)的文字稿，权利要求 1–10 |
+| [CN123283418A](CN123283418A/webtext.md) | 智风起光刻机三臂滚轮闭环晶圆对中装置 | 待原件，保留[公开网页](https://patents.google.com/patent/CN123283418A/zh)的文字稿，权利要求 1–9 |
+| [CN123267585A](CN123267585A/webtext.md) | 米莱芯程 4f 双远心沙姆调焦调平测量系统（FLS） | 待原件，保留[公开网页](https://patents.google.com/patent/CN123267585A/zh)的文字稿，权利要求 1–16 |
+| [CN123267405A](CN123267405A/webtext.md) | 米莱芯程 12 片式宽波段离轴对准物镜与系统 | 待原件，保留[公开网页](https://patents.google.com/patent/CN123267405A/zh)的文字稿，权利要求 1–12 |
 | [CN115857281A](CN115857281A/fulltext.md) | 整面扫描的接近式方案 | [公报](CN115857281A/original.pdf)，MinerU 覆盖 15/15 页，部分核对，第 2、9–11、13–15 页，权利要求 1，图 1、3、4 |
 | [CN116610006A](CN116610006A/fulltext.md) | 整面扫描的投影方案 | [公报](CN116610006A/original.pdf)，MinerU 覆盖 30/30 页，部分核对，第 2、7–9、12–14、16、20、29 页，权利要求 8，图 2、4、13、27 |
 | [CN113960894A](CN113960894A/fulltext.md) | 接触与接近曝光 | [公报](CN113960894A/original.pdf)，MinerU 覆盖 12/12 页，部分核对，第 4、5、9 页，图 1–3 |
