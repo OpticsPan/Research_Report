@@ -2,7 +2,7 @@
 
 [返回设备汇总](README.md)　[下载 Excel](国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)
 
-截至 2026-12-25。时间栏采用网页发布日期或资料所属期，未注明发布日期的产品页记录本次访问日。S01 至 S50 对应设备表，S51 至 S55 用于解释收录范围。引用公司年报时采用公告的 HTML 正文。
+截至 2026-12-25。时间栏采用网页发布日期或资料所属期，未注明发布日期的产品页记录本次访问日。S01 至 S50 及 S56 至 S60 对应设备表，S51 至 S55 用于解释收录范围。引用公司年报时采用公告的 HTML 正文。
 
 ### S01
 
@@ -333,3 +333,33 @@ WLP-8 已进入多方验证小节及曲鲁杰访谈。客户对接始于 2021 �
 [中国光博会 芯东来 STi-302A](https://exhibitors.cioe.cn/jtycn/zs81501.html)　2026 展商目录
 
 上海芯东来展商页的产品区。独立的产品名称，未将其与 STi-301 合并。
+
+### S56
+
+[进博会 上微扫描机光源](https://news.sina.cn/gn/2026-11-09/detail-iniycmua3265305.d.html?cid=56261&node_id=56261&vt=4)　2026-11-09
+
+新浪转载，两类技术路线及光源段。SSB800 使用 i-line（365 nm），SSC800 使用 KrF（248 nm）。
+
+### S57
+
+[IT之家 AST6200 照明系统](https://finance.sina.com.cn/tech/digi/2025-11-26/doc-infysxmm1953115.shtml)　2025-11-26
+
+新浪转载，高照度 i-line 光源段。365 nm 是光源波长。350 nm 是该机标称分辨率。
+
+### S58
+
+[物联网世界 上微封装机发运回顾](https://mobile.iotworld.com.cn/View.aspx/news-f3a0d99ef3ea6252)　访问于 2026-12-25
+
+回顾 2021 年 9 月 18 日发布会与 SSB500 系列部分。报道将新品称作 SSB520，结合系列资料判断曝光方式。发布会原稿未列型号。
+
+### S59
+
+[上微 SSB500 系列展商介绍](https://sip-cn.sensor-expo.com/product/2911.html)　访问于 2026-12-25
+
+传感器展商产品页，SSB500 系列步进投影光刻机说明。系列有多种物镜及光源配置，未据此推定该台波长。
+
+### S60
+
+[SEMICON Taiwan 容道社 RPA-600](https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=661889&FromPage=Exhibitors.aspx&IndexInList=491&ListByBooth=true&Nav=False&ParentBoothID=)　2026 展商目录
+
+RDS 展商页面 RPA-600 产品段。英文产品页使用 Mask Aligner，中文目录称投影式。两处均未明确扫描或步进。
