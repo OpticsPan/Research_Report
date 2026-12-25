@@ -1,15 +1,17 @@
-> **Antigravity 独立归档版（2026-12-25）**  
-> 本目录为 Antigravity 独立检索、独立解析专利并定稿的完整版本，保留仓库历史版本入口且不覆盖已有报告。  
-> **直达附件**：[下载 Excel（7-Sheet 按技术路线分类，首表为扫描-步进投影式）](国产光刻设备调研汇总_Antigravity独立版.xlsx?raw=true) · [下载 PPTX（13页含原理图/动画与专利附图对照）](国产光刻机原理与竞品专利结构解析_Antigravity独立版.pptx?raw=true) · [来源表与专利结构证据](sources.md#专利与结构证据)
-
 # 近几年国产光刻设备发布情况与竞品专利结构独立调研报告（Antigravity 独立版）
 
-- **调研主体**：Antigravity（完全独立检索、独立解析专利、独立成稿与制表）
-- **定稿日期**：2026年12月25日
-- **配套交付文件**：
-  - 分类汇总表：`国产光刻设备调研汇总_Antigravity独立版.xlsx`（7个工作表，Sheet 1 为「扫描-步进投影式光刻机」，共收录 35 条前道/封装/特色设备条目）
-  - 原理与专利演示文稿：`国产光刻机原理与竞品专利结构解析_Antigravity独立版.pptx`（13页，含6类设备原理图与嵌入动态 GIF 演示、中/美原始专利附图对照）
-  - 原始专利存档与 OCR 解析包：本机项目 `work/patents/` 与 `work/parsed_patents/`（已按 MinerU `standard` 档、自动 OCR、全页、zip 格式完成 13 份核心专利 PDF 解析，并保留原件、Markdown、附图与原页对应关系）
+**完成 Agent**　Antigravity　·　**报告版本**　v1.0　·　**定稿日期**　2026-12-25
+
+## 配套文件
+
+| 文件 | 内容 |
+| --- | --- |
+| [国产光刻设备调研汇总_Antigravity_v1.0.xlsx](国产光刻设备调研汇总_Antigravity_v1.0.xlsx) | 35 条设备记录，7 张工作表。首表为扫描-步进投影式光刻机。 |
+| [国产光刻机原理与竞品专利结构解析_Antigravity_v1.0.pptx](国产光刻机原理与竞品专利结构解析_Antigravity_v1.0.pptx) | 13 页，含 6 类设备原理动画和中美专利附图对照。 |
+
+点击文件名进入 GitHub 文件页，再按需点击下载按钮。[来源与专利结构证据](sources.md#专利与结构证据) · [全部报告](../../README.md)
+
+- 原始专利存档与 OCR 解析包：本机项目 `work/patents/` 与 `work/parsed_patents/`（已按 MinerU `standard` 档、自动 OCR、全页、zip 格式完成 13 份核心专利 PDF 解析，并保留原件、Markdown、附图与原页对应关系）
 
 ---
 
