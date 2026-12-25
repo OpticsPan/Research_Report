@@ -6,6 +6,7 @@
 
 ## 2026-12-25
 
+- 修订[国产光刻设备分类](reports/semiconductor-equipment/2026-12-china-lithography/README.md)，根据容道社产品资料及星空的两件专利，将成像方式与扫描覆盖范围分开。保留 33 条性能记录，补充[20 页原理图解](reports/semiconductor-equipment/2026-12-china-lithography/光刻机的成像与扫描原理_竞品专利图解.pptx?raw=true)、[Excel 专利索引](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)和[18 件专利的出处与图文定位](reports/semiconductor-equipment/2026-12-china-lithography/sources.md#专利与结构证据)。其中 16 件附完整公报及逐页稿，另 2 件标为待原件。
 - 将[国产光刻设备汇总](reports/semiconductor-equipment/2026-12-china-lithography/README.md)的 33 条记录按技术路线拆成 [9 张 Excel 工作表](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)。第一张列扫描-步进投影式光刻机，光源单列，另设待核实表。在线表同步分组并[补充分类依据](reports/semiconductor-equipment/2026-12-china-lithography/sources.md#s56)。
 - 发布[国产前道与先进封装光刻设备汇总](reports/semiconductor-equipment/2026-12-china-lithography/README.md)，提供[可筛选的 Excel 表格](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)和[逐项来源](reports/semiconductor-equipment/2026-12-china-lithography/sources.md)。收录 18 家厂商的 33 条记录，分别标注新品、发运、验证及资料披露的时间与指标条件。
 - 在[首页](README.md#调研结果)增加全部已发布调研的直达链接，最新成果排在最前。把保留历史入口和同步更新顺序写入[长期偏好](PREFERENCES.md)及[提交前检查清单](templates/pre-commit-checklist.md)。

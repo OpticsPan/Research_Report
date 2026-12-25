@@ -6,7 +6,7 @@
 
 | 日期 | 调研主题 | 文件与来源 |
 | --- | --- | --- |
-| 2026-12-25 | [国产前道与先进封装光刻设备发布及性能汇总（2021—2026）](reports/semiconductor-equipment/2026-12-china-lithography/README.md) | **[下载 Excel（按技术路线分表）](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)** · [来源](reports/semiconductor-equipment/2026-12-china-lithography/sources.md) |
+| 2026-12-25 | [国产前道与先进封装光刻设备发布及性能汇总（2021—2026）](reports/semiconductor-equipment/2026-12-china-lithography/README.md) | **[下载 Excel（按技术路线分表）](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)** · **[原理图解 PPT](reports/semiconductor-equipment/2026-12-china-lithography/光刻机的成像与扫描原理_竞品专利图解.pptx?raw=true)** · [专利](reports/semiconductor-equipment/2026-12-china-lithography/sources.md#专利与结构证据) · [来源](reports/semiconductor-equipment/2026-12-china-lithography/sources.md) |
 | 2026-11-03 | [ASML 光刻机发展时间轴](reports/semiconductor-equipment/2026-11-asml-product-timeline/ASML_光刻机发展时间轴_2页.pptx) | [下载两页 PPT](reports/semiconductor-equipment/2026-11-asml-product-timeline/ASML_光刻机发展时间轴_2页.pptx?raw=true) |
 | 2026-11-03 | [KrF 与 i-line 光刻机的物镜、晶圆台与技术参数对比](reports/semiconductor-equipment/2026-11-krf-vs-i-line/README.md) | [在线阅读](reports/semiconductor-equipment/2026-11-krf-vs-i-line/README.md) |
 

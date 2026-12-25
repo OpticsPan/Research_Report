@@ -22,6 +22,24 @@
 
 | 公开号与转写稿 | 专利名称 | 转写状态 |
 | --- | --- | --- |
+| [CN115857281A](CN115857281A/fulltext.md) | 整面扫描的接近式方案 | [公报](CN115857281A/original.pdf)，MinerU 覆盖 15/15 页，部分核对，第 2、9–11、13–15 页，权利要求 1，图 1、3、4 |
+| [CN116610006A](CN116610006A/fulltext.md) | 整面扫描的投影方案 | [公报](CN116610006A/original.pdf)，MinerU 覆盖 30/30 页，部分核对，第 2、7–9、12–14、16、20、29 页，权利要求 8，图 2、4、13、27 |
+| [CN113960894A](CN113960894A/fulltext.md) | 接触与接近曝光 | [公报](CN113960894A/original.pdf)，MinerU 覆盖 12/12 页，部分核对，第 4、5、9 页，图 1–3 |
+| [CN114690589A](CN114690589A/fulltext.md) | 全自动接近曝光 | [公报](CN114690589A/original.pdf)，MinerU 覆盖 22/22 页，部分核对，第 8–10、20–21 页，图 1、12、13 |
+| [CN119439652A](CN119439652A/fulltext.md) | 接近曝光的调平 | [公报](CN119439652A/original.pdf)，MinerU 覆盖 18/18 页，部分核对，第 4、16–17 页，图 8、9 |
+| [US7283236B2](US7283236B2/fulltext.md) | 步进与扫描投影 | [公报](US7283236B2/original.pdf)，MinerU 覆盖 14/14 页，部分核对，第 2、10 页，图 1，Step mode 与 Scan mode |
+| [US6154269A](US6154269A/fulltext.md) | 扫描投影 | [公报](US6154269A/original.pdf)，MinerU 覆盖 11/11 页，部分核对，第 2、6、8 页，图 1 与扫描速度关系 |
+| [CN101086627A](CN101086627A/fulltext.md) | 步进重复式投影 | [公报](CN101086627A/original.pdf)，MinerU 覆盖 28/28 页，部分核对，第 6、19、26 页，图 5a、14a、14b |
+| [CN104076613A](CN104076613A/fulltext.md) | 扫描步进投影 | [公报](CN104076613A/original.pdf)，MinerU 覆盖 14/14 页，部分核对，第 4、10 页，图 1 和 [0002]–[0003] |
+| [CN115981113A](CN115981113A/fulltext.md) | 无掩模光学直写 | [公报](CN115981113A/original.pdf)，MinerU 覆盖 12/12 页，部分核对，第 6–7、11–12 页，图 1、3 |
+| [CN111316166A](CN111316166A/fulltext.md) | 双光子激光直写 | [公报](CN111316166A/original.pdf)，MinerU 覆盖 17/17 页，部分核对，第 6–8、13 页，图 1 |
+| [CN112882353A](CN112882353A/fulltext.md) | 电子束直写 | [公报](CN112882353A/original.pdf)，MinerU 覆盖 12/12 页，部分核对，第 6–8、10–11 页，图 1–3 |
+| [CN117761967A](CN117761967A/fulltext.md) | 紫外纳米压印 | [公报](CN117761967A/original.pdf)，MinerU 覆盖 9/9 页，部分核对，第 5、7–8 页，图 1、2 |
+| [US20070035731A1](US20070035731A1/fulltext.md) | 掩模对准 | [公报](US20070035731A1/original.pdf)，MinerU 覆盖 9/9 页，部分核对，第 3–4、7–8 页，图 2、3 及 [0025] |
+| [US20040156028A1](US20040156028A1/fulltext.md) | 双面投影曝光 | [公报](US20040156028A1/original.pdf)，MinerU 覆盖 16/16 页，部分核对，第 2–4、12–13 页，图 1、2A、2B、3A、3B |
+| [US5959784A](US5959784A/fulltext.md) | 大面积投影 | [公报](US5959784A/original.pdf)，MinerU 覆盖 15/15 页，部分核对，第 4–5、10 页，图 3、4 与第二实施例 |
+| [CN121680000A](CN121680000A/webtext.md) | 双光子激光直写 | 待原件，保留[公开网页](https://patents.google.com/patent/CN121680000A/zh)的文字稿，网页 [0017]–[0019]，图 1 的文字说明 |
+| [CN121091610A](CN121091610A/webtext.md) | 电子束直写 | 待原件，保留[公开网页](https://patents.google.com/patent/CN121091610A/zh)的文字稿，网页 [0067]、[0081]–[0086]，图 2 的文字说明 |
 | [US6806942B2](US6806942B2/README.md) | ZEISS i-line 投影曝光系统 | [40 页本地 MineU 稿](US6806942B2/fulltext.md) · [原件](US6806942B2/original.pdf)，图 1 分页拼接；图 2、表 1 已逐面复核并计算 32 件几何 |
 | [DE102024111454A1](DE102024111454A1/README.md) | ZEISS 248 nm／NA 0.80 第四实施例 N801 | [36 页本地 MineU 稿](DE102024111454A1/fulltext.md) · [DPMA 原件](DE102024111454A1/original.pdf)，表 9、9A 的 37 行处方、7 个非球面的系数与图 9 |
 | [EP1006387A2](EP1006387A2/README.md) | ZEISS 248 nm 图 5 的欧洲同族公开本 | [29 页 MineU 稿](EP1006387A2/fulltext.md) · [原件](EP1006387A2/original.pdf)，第 5 页说明、表 5 第 15–17 页核对 37 片处方及单面 Hmax。 |

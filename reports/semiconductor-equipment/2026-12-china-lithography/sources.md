@@ -2,7 +2,7 @@
 
 [返回设备汇总](README.md)　[下载 Excel](国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)
 
-截至 2026-12-25。时间栏采用网页发布日期或资料所属期，未注明发布日期的产品页记录本次访问日。S01 至 S50 及 S56 至 S60 对应设备表，S51 至 S55 用于解释收录范围。引用公司年报时采用公告的 HTML 正文。
+截至 2026-12-25。时间栏采用网页发布日期或资料所属期，未注明发布日期的产品页记录本次访问日。S01 至 S50 及 S56 至 S62 对应设备表，S51 至 S55 解释收录范围，S63 至 S66 用于比较商品规格。另见[专利与结构证据](#专利与结构证据)。引用公司年报时采用公告的 HTML 正文。
 
 ### S01
 
@@ -104,7 +104,7 @@ PLP 2000 获单与玉之泉应用段。7 月 3 日订单消息及微纳加工场
 
 [IICIE 容道社 RPA-600](https://exhibitors.semi-e.com/jtycn/cp1722.html)　2026 展商目录
 
-14F08，产品介绍。分辨率、3σ 套刻、标准产能、支持片径同列。首发日期未核实。
+14F08，产品介绍。投影式，NA 0.158，焦深 6–8 µm。分辨率、3σ 套刻、标准产能和兼容片径同列。
 
 ### S18
 
@@ -362,4 +362,188 @@ WLP-8 已进入多方验证小节及曲鲁杰访谈。客户对接始于 2021 �
 
 [SEMICON Taiwan 容道社 RPA-600](https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=661889&FromPage=Exhibitors.aspx&IndexInList=491&ListByBooth=true&Nav=False&ParentBoothID=)　2026 展商目录
 
-RDS 展商页面 RPA-600 产品段。英文产品页使用 Mask Aligner，中文目录称投影式。两处均未明确扫描或步进。
+RDS 展商页面 RPA-600 产品段。英文展页称 Mask Aligner，并称自主开发的光学镜头 NA 为 0.158。中文展页明确为投影式，均未披露运动轨迹或倍率。
+
+### S61
+
+[星空科技 iAS 官网](https://www.istar-group.com/?products_53/826.html)　访问于 2026-12-25
+
+型号、最大基片尺寸及系列分辨率。iAS3000 还列 310 × 310 mm。iAS6000 对应 515 × 510 和 700 × 700 mm 两档。与 2025 展商目录并列，未从官网反推首发年份。
+
+### S62
+
+[中国光博会 星空科技](https://exhibitors.cioe.cn/jtycn/zs79630.html)　访问于 2026-12-25
+
+广东星空科技装备有限公司展商简介。智慧星空（上海）是全资研发及集成子公司，构成专利与厂商的关联依据。
+
+### S63
+
+[ASML NXT:2050i](https://www.asml.com/en/products/duv-lithography-systems/twinscan-nxt2050i)　访问于 2026-12-25
+
+Projection lens 段。193 nm、NA 1.35、4 倍缩小及 26 × 33 mm 曝光场。
+
+### S64
+
+[Nikon NSR-S635E](https://www.nikon.com/business/semi/lineup/)　访问于 2026-12-25
+
+产品线 NSR-S635E 规格。193 nm、NA 1.35、1:4 缩小与最大曝光场。
+
+### S65
+
+[Nikon FX-6ASLH](https://www.nikon.com/company/news/2026/1026_01/)　2026-10-26
+
+多镜头系统说明、脚注 7 与规格表。平板显示投影系统采用 1:1 倍率。仅比较光学原理。
+
+### S66
+
+[Ushio UX-4](https://ushio-maskaligner.com/)　访问于 2026-12-25
+
+全场投影对准机产品简介。用大视场镜头单次非接触曝光最大 8 英寸晶圆。只作例证。
+
+## 专利与结构证据
+
+以下 16 份 PDF 共 254 页，附 MinerU 逐页稿。图页保留原图及编号，页码为物理页数。P17 和 P18 只取得网页正文，缺少公报图页。专利用于展示原理和可选实施例，具体设备配置以型号资料为准。
+
+### P01
+
+[CN115857281A　一种接近接触式曝光装置](https://patents.google.com/patent/CN115857281A/zh)　深圳智达星空科技（集团）有限公司、智慧星空（上海）工程技术有限公司，2023-03-28。
+
+[原始公报](https://patentimages.storage.googleapis.com/b8/d0/ae/99a0543be24e81/CN115857281A.pdf)　[PDF 副本](../../../materials/patents/CN115857281A/original.pdf)　[15 页转写稿](../../../materials/patents/CN115857281A/fulltext.md)。定位到第 2、9–11、13–15 页，权利要求 1，图 1、3、4。
+
+掩模与基片共同扫过较小照明场。照明区需要拼接，支持局部校正。与 iAS 同集团，未绑定机型。
+
+### P02
+
+[CN116610006A　微透镜阵列曝光装置以及微透镜阵列曝光方法](https://patents.google.com/patent/CN116610006A/zh)　智慧星空（上海）工程技术有限公司、深圳智达星空科技（集团）有限公司，2023-08-18。
+
+[原始公报](https://patentimages.storage.googleapis.com/af/ff/5d/d0fd1e5c767a6d/CN116610006A.pdf)　[PDF 副本](../../../materials/patents/CN116610006A/original.pdf)　[30 页转写稿](../../../materials/patents/CN116610006A/fulltext.md)。定位到第 2、7–9、12–14、16、20、29 页，权利要求 8，图 2、4、13、27。
+
+两级成像可各取 −1 倍，合成为正立等倍像。子场可往复拼接。与 iAS 同集团，未绑定机型。
+
+### P03
+
+[CN113960894A　一种接近接触式曝光装置](https://patents.google.com/patent/CN113960894A/zh)　智慧星空（上海）工程技术有限公司、深圳智达星空科技（集团）有限公司，2022-01-21。
+
+[原始公报](https://patentimages.storage.googleapis.com/7b/6e/08/2c11576d066577/CN113960894A.pdf)　[PDF 副本](../../../materials/patents/CN113960894A/original.pdf)　[12 页转写稿](../../../materials/patents/CN113960894A/fulltext.md)。定位到第 4、5、9 页，图 1–3。
+
+前两图比较零间隙和留隙曝光，图 3 是带调平与对准系统的实施例。前两图是背景技术。
+
+### P04
+
+[CN114690589A　一种全自动接近式曝光机](https://patents.google.com/patent/CN114690589A/zh)　苏州中特微电子科技有限公司，2022-07-01。
+
+[原始公报](https://patentimages.storage.googleapis.com/09/64/74/ca04c7a00c455b/CN114690589A.pdf)　[PDF 副本](../../../materials/patents/CN114690589A/original.pdf)　[22 页转写稿](../../../materials/patents/CN114690589A/fulltext.md)。定位到第 8–10、20–21 页，图 1、12、13。
+
+精对位机构调节晶圆位置和角度，曝光光源另设。同厂技术例，未绑定 AT-MA 具体配置。
+
+### P05
+
+[CN119439652A　一种接近接触式曝光机的工件台](https://patents.google.com/patent/CN119439652A/zh)　苏州中特微电子科技有限公司，2025-02-14。
+
+[原始公报](https://patentimages.storage.googleapis.com/64/9a/79/89c1cf8e1c267b/CN119439652A.pdf)　[PDF 副本](../../../materials/patents/CN119439652A/original.pdf)　[18 页转写稿](../../../materials/patents/CN119439652A/fulltext.md)。定位到第 4、16–17 页，图 8、9。
+
+调平球帮助建立平行关系，曝光间隙取决于工艺。机械接触调平不能证明接触曝光。
+
+### P06
+
+[US7283236B2　Alignment system and lithographic apparatus equipped with such an alignment system](https://patents.google.com/patent/US7283236B2/en)　ASML Netherlands B.V.，2007-10-16。
+
+[原始公报](https://patentimages.storage.googleapis.com/79/be/e4/36ec5290a1cf57/US7283236B2.pdf)　[PDF 副本](../../../materials/patents/US7283236B2/original.pdf)　[14 页转写稿](../../../materials/patents/US7283236B2/fulltext.md)。定位到第 2、10 页，图 1，Step mode 与 Scan mode。
+
+投影系统位于两台之间。静态整场与双台同步扫描分开描述。通用示意，与 NXT:2050i 规格分开。
+
+### P07
+
+[US6154269A　Method of evaluating performance of a scan-type exposure apparatus](https://patents.google.com/patent/US6154269A/en)　Nikon Corporation，2000-11-28。
+
+[原始公报](https://patentimages.storage.googleapis.com/d4/45/b0/3945e82ac46ff5/US6154269.pdf)　[PDF 副本](../../../materials/patents/US6154269A/original.pdf)　[11 页转写稿](../../../materials/patents/US6154269A/fulltext.md)。定位到第 2、6、8 页，图 1 与扫描速度关系。
+
+掩模与晶圆沿狭缝同步扫描，曝光系统还可测量积分剂量。通用示意，与 NSR-S635E 规格分开。
+
+### P08
+
+[CN101086627A　凸点光刻机的曝光方法](https://patents.google.com/patent/CN101086627A/zh)　上海微电子装备有限公司，2007-12-12。
+
+[原始公报](https://patentimages.storage.googleapis.com/63/5a/86/b34c7bd29f6994/CN101086627A.pdf)　[PDF 副本](../../../materials/patents/CN101086627A/original.pdf)　[28 页转写稿](../../../materials/patents/CN101086627A/fulltext.md)。定位到第 6、19、26 页，图 5a、14a、14b。
+
+当前场曝光期间晶圆保持静止，场间移动。全场曝光仍可逐场步进。凸点光刻方法，不对应具体机型。
+
+### P09
+
+[CN104076613A　基于圆形掩模的步进扫描光刻机及其曝光方法](https://patents.google.com/patent/CN104076613A/zh)　上海微电子装备有限公司，2014-10-01。
+
+[原始公报](https://patentimages.storage.googleapis.com/8f/85/ef/f3f483e3cefbbf/CN104076613A.pdf)　[PDF 副本](../../../materials/patents/CN104076613A/original.pdf)　[14 页转写稿](../../../materials/patents/CN104076613A/fulltext.md)。定位到第 4、10 页，图 1 和 [0002]–[0003]。
+
+传统结构含掩模台、狭缝、镜头及工件台。图 1 是背景技术，专利另提出圆形掩模。
+
+### P10
+
+[CN115981113A　曝光系统的控制方法和曝光系统](https://patents.google.com/patent/CN115981113A/zh)　合肥芯碁微电子装备股份有限公司，2023-04-18。
+
+[原始公报](https://patentimages.storage.googleapis.com/b3/65/be/ed8679806416ae/CN115981113A.pdf)　[PDF 副本](../../../materials/patents/CN115981113A/original.pdf)　[12 页转写稿](../../../materials/patents/CN115981113A/fulltext.md)。定位到第 6–7、11–12 页，图 1、3。
+
+平台位置信号协调脉冲激光器及空间光调制器，物镜投出数字图形。未绑定具体 WLP 或 PLP 机型。
+
+### P11
+
+[CN111316166A　用于可缩放亚微米增材制造的深度分辨的并行双光子聚合的系统和方法](https://patents.google.com/patent/CN111316166A/zh)　劳伦斯·利弗莫尔国家安全有限责任公司，2020-06-19。
+
+[原始公报](https://patentimages.storage.googleapis.com/be/72/d3/4e01b3e9786141/CN111316166A.pdf)　[PDF 副本](../../../materials/patents/CN111316166A/original.pdf)　[17 页转写稿](../../../materials/patents/CN111316166A/fulltext.md)。定位到第 6–8、13 页，图 1。
+
+时间聚焦使短脉冲在焦面重合，选择性地引发双光子聚合。同类研究方案，非玉之泉装机图。
+
+### P12
+
+[CN112882353A　一种基于柔性纳米伺服运动系统的扫描电镜直写光刻系统](https://patents.google.com/patent/CN112882353A/zh)　清华大学，2021-06-01。
+
+[原始公报](https://patentimages.storage.googleapis.com/dd/de/42/d235c052c34ce2/CN112882353A.pdf)　[PDF 副本](../../../materials/patents/CN112882353A/original.pdf)　[12 页转写稿](../../../materials/patents/CN112882353A/fulltext.md)。定位到第 6–8、10–11 页，图 1–3。
+
+以扫描电镜为电子束源，配合运动系统直写图形。同类研究方案，非羲之装机图。
+
+### P13
+
+[CN117761967A　一种纳米压印平压设备](https://patents.google.com/patent/CN117761967A/zh)　璞璘科技（杭州）有限公司，2024-03-26。
+
+[原始公报](https://patentimages.storage.googleapis.com/c5/ab/ae/57bb00bcde5d22/CN117761967A.pdf)　[PDF 副本](../../../materials/patents/CN117761967A/original.pdf)　[9 页转写稿](../../../materials/patents/CN117761967A/fulltext.md)。定位到第 5、7–8 页，图 1、2。
+
+模具压入材料，紫外照射固化，分离后保留形貌。同厂平压方案，未绑定具体型号。
+
+### P14
+
+[US20070035731A1　Direct alignment in mask aligners](https://patents.google.com/patent/US20070035731A1/en)　Hülsmann 等，SUSS MicroTec 关联文本，2007-02-15。
+
+[原始公报](https://patentimages.storage.googleapis.com/6e/38/8f/904c433286a34c/US20070035731A1.pdf)　[PDF 副本](../../../materials/patents/US20070035731A1/original.pdf)　[9 页转写稿](../../../materials/patents/US20070035731A1/fulltext.md)。定位到第 3–4、7–8 页，图 2、3 及 [0025]。
+
+比较掩模与晶圆的相对位置，区分曝光间隙与直接接触。作为对准原理参照。
+
+### P15
+
+[US20040156028A1　Both side projection exposure apparatus](https://patents.google.com/patent/US20040156028A1/en)　Shoichi Okada，Ushio 关联文本，2004-08-12。
+
+[原始公报](https://patentimages.storage.googleapis.com/29/9c/0c/7c53fda6229134/US20040156028A1.pdf)　[PDF 副本](../../../materials/patents/US20040156028A1/original.pdf)　[16 页转写稿](../../../materials/patents/US20040156028A1/fulltext.md)。定位到第 2–4、12–13 页，图 1、2A、2B、3A、3B。
+
+掩模图形经投影光学系统转移到工件。同厂双面方案，不能代表 UX-4 或 RPA-600。
+
+### P16
+
+[US5959784A　Optical projection systems and projection-exposure apparatus comprising same](https://patents.google.com/patent/US5959784A/en)　Nikon Corporation，1999-09-28。
+
+[原始公报](https://patentimages.storage.googleapis.com/23/4b/02/d858514665eb2a/US5959784.pdf)　[PDF 副本](../../../materials/patents/US5959784A/original.pdf)　[15 页转写稿](../../../materials/patents/US5959784A/fulltext.md)。定位到第 4–5、10 页，图 3、4 与第二实施例。
+
+七路投影子系统 54A–54G，优选正立等倍、双侧远心。光学设计参照，未绑定 FX 或 iAS。
+
+### P17
+
+[CN121680000A　一种高通量三维超分辨双光子激光直写系统和方法](https://patents.google.com/patent/CN121680000A/zh)　浙江大学、杭州玉之泉精密仪器有限公司，2026-03-17。
+
+[网页文字](../../../materials/patents/CN121680000A/webtext.md)　待取得公报 PDF。定位到网页 [0017]–[0019]，图 1 的文字说明。
+
+飞秒激光经扩束与光栅后，由数字微镜阵列和物镜将图形写入材料。公司联合申请，未绑定万通道设备。
+
+### P18
+
+[CN121091610A　电子束曝光机的曝光方法及电子束曝光机](https://patents.google.com/patent/CN121091610A/zh)　Dongguan Zeyou Technology Co., Ltd.，2025-12-09。
+
+[网页文字](../../../materials/patents/CN121091610A/webtext.md)　待取得公报 PDF。定位到网页 [0067]、[0081]–[0086]，图 2 的文字说明。
+
+电子枪、聚焦偏转系统、束闸与位移台协同，场内偏转，场间换位。同类厂商，非羲之 XEBL100。
