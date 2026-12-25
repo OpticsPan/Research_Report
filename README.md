@@ -1,6 +1,16 @@
 # 行业调研报告
 
-这里维护行业调研报告的正文、关键数据来源和修订记录。阅读已发布的研究，请看[报告目录](reports/README.md)。报告发布、重要勘误和协作流程调整见[仓库变更记录](CHANGELOG.md)。
+## 调研结果
+
+按最近发布或实质修订日期排列，最新在前。查看[完整报告目录](reports/README.md)可核对各篇的数据截止日。
+
+| 日期 | 调研主题 | 文件与来源 |
+| --- | --- | --- |
+| 2026-12-25 | [国产前道与先进封装光刻设备发布及性能汇总（2021—2026）](reports/semiconductor-equipment/2026-12-china-lithography/README.md) | **[下载 Excel](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)** · [来源](reports/semiconductor-equipment/2026-12-china-lithography/sources.md) |
+| 2026-11-03 | [ASML 光刻机发展时间轴](reports/semiconductor-equipment/2026-11-asml-product-timeline/ASML_光刻机发展时间轴_2页.pptx) | [下载两页 PPT](reports/semiconductor-equipment/2026-11-asml-product-timeline/ASML_光刻机发展时间轴_2页.pptx?raw=true) |
+| 2026-11-03 | [KrF 与 i-line 光刻机的物镜、晶圆台与技术参数对比](reports/semiconductor-equipment/2026-11-krf-vs-i-line/README.md) | [在线阅读](reports/semiconductor-equipment/2026-11-krf-vs-i-line/README.md) |
+
+[仓库变更记录](CHANGELOG.md)收录报告发布、重要勘误和协作流程调整。
 
 [专利资料库](materials/patents/README.md)收录从原始 PDF 转写的 Markdown 全文，供报告引用和 AI 检索。
 
@@ -15,7 +25,7 @@
 1. **选题**　在 [Issues](https://github.com/OpticsPan/Research_Report/issues/new/choose) 选择「研究选题」，写明报告面向谁、要回答什么问题、覆盖哪些市场和年份。认领选题后，在 Issue 上指定负责人。查阅[用户偏好](PREFERENCES.md)，把本篇的特殊要求写入选题 Issue。
 2. **撰写**　在最新的 `main` 上准备改动。在 `reports/<行业>/<YYYY-MM>-<主题>/` 下复制[报告模板](templates/report.md)为 `README.md`，复制[来源表](templates/sources.md)为 `sources.md`。例如，`reports/储能/2026-11-工商业储能需求/`。月份取首次发布月份，修订沿用原目录。
 3. **审阅**　在[报告目录](reports/README.md)增加条目，按[提交前检查清单](templates/pre-commit-checklist.md)核对结论、统计口径和估算过程。涉及主要结论的疑问应在发布前处理，可在选题 Issue 中记录讨论。
-4. **发布与修订**　将核对后的变更直接提交到 `main` 即为发布，提交说明关联选题 Issue（如有）。后续数据更新或勘误追加提交，同步更新正文的修订记录和目录中的数据截止日。引用特定版本时使用该版的 GitHub 提交链接。
+4. **发布与修订**　将核对后的变更直接提交到 `main` 即为发布，提交说明关联选题 Issue（如有）。后续数据更新或勘误追加提交，同步更新正文的修订记录、目录中的数据截止日和首页直达链接。首页按最近发布或实质修订日倒序排列。引用特定版本时使用该版的 GitHub 提交链接。
 
 ## 引用与数据口径
 

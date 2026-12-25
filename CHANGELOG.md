@@ -4,6 +4,11 @@
 
 把新条目连同对应变更一次提交到 `main`，并将条目写在最上方，按日期（YYYY-MM-DD）归档。每条写明改了什么、对读者或作者有什么影响，并链接对应的报告、Issue 或提交。报告勘误还应在正文修订记录中保留原值、新值和修订依据。
 
+## 2026-12-25
+
+- 发布[国产前道与先进封装光刻设备汇总](reports/semiconductor-equipment/2026-12-china-lithography/README.md)，提供[可筛选的 Excel 表格](reports/semiconductor-equipment/2026-12-china-lithography/国产光刻设备发布与性能汇总_2021-2026.xlsx?raw=true)和[逐项来源](reports/semiconductor-equipment/2026-12-china-lithography/sources.md)。收录 18 家厂商的 33 条记录，分别标注新品、发运、验证及资料披露的时间与指标条件。
+- 在[首页](README.md#调研结果)增加全部已发布调研的直达链接，最新成果排在最前。把保留历史入口和同步更新顺序写入[长期偏好](PREFERENCES.md)及[提交前检查清单](templates/pre-commit-checklist.md)。
+
 ## 2026-11-03
 
 - [两页 ASML 时间轴](reports/semiconductor-equipment/2026-11-asml-product-timeline/ASML_光刻机发展时间轴_2页.pptx)改为展示上市进度：保留已确认的出货季度；其余机型采用官方发布、产品引入、型号公布或最晚已存在的产品记录，并逐项注明时间依据。23 个条目均恢复时间轴定位，只有年份的用全年短横线，`≤` 表示时间上界，NXT:1960Bi 的 2011 / 2013 冲突年份并列显示。继续使用两页、微软雅黑和等比例年份轴，技术参数及其 `NAN` 判定保持上一核查版一致。
